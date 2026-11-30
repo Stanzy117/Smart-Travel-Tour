@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Smart Travel & Tour Guide - Explore amazing destinations, discover tour packages and plan your perfect journey.">
+<title>Smart Travel & Tour Guide</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+   <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAVIGATION -->
+<header class="header" id="header">
+    
+    <div class="container nav-container">
+
+        <a href="home.html" class="logo">
+            <i class="fa-solid fa-earth-americas"></i>
+            <span>Smart<span>Travel</span></span>
+        </a>
+        
+        <nav class="navbar" id="navbar">
+
+            <a href="home.html" class="nav-link active">Home</a>
+
+            <a href="destination_gellery.html" class="nav-link">Destinations</a>
+
+            <a href="tour_packages.html" class="nav-link">Tour Packages</a>
+
+            <a href="booking_form.html" class="nav-link">Book a Tour</a>
+
+            <a href="testimonials.html" class="nav-link">Testimonials</a>
+
+            <a href="contact.html" class="nav-link">Contact</a>
+
+            <a href="booking_form.html" class="nav-button">Book Now</a>
+
+        </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"
+                aria-expanded="false" aria-controls="navbar"
+>
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<main>
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+
+            <p class="hero-subtitle">
+                <i class="fa-solid fa-location-dot"></i>
+                Discover. Explore. Experience.
+            </p>
+            
+            <h1>
+                Explore The World,
+                <span>Create Unforgettable Memories.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover breathtaking destinations, exciting tour packages
+                and unforgettable travel experiences with Smart Travel &
+                Tour Guide.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="destination_gellery.html" class="btn btn-primary">
+                    Explore Destinations
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="tour_packages.html" class="btn btn-outline">View Tour Packages</a>
+
+            </div>
+        </div>
+
+<!-- Hero Search -->
+<div class="hero-search-wrapper">
+    
+    <div class="container">
+        
+        <div class="hero-search">
+            
+            <div class="search-heading">
+                <h3>Find Your Next Adventure</h3>
+                <p>Search for your dream destination</p>
+            </div>
+            
+            <form id="destinationSearchForm">
+                
+            <div class="search-field">
+                <i class="fa-solid fa-location-dot"></i>
+                    
+                <div>
+                    <label for="destinationSearch">Destination</label>
+                    <input type="text" id="destinationSearch" placeholder="Where do you want to go?" autocomplete="off">
+                </div>
+            </div>
+            
+            <div class="search-field">
+                <i class="fa-solid fa-calendar-days"></i>
+            <div>
+                <label for="travelDate">Travel Date</label>
+                <input type="date" id="travelDate">
+            </div>
+
+            </div>
+            
+            <div class="search-field">
+                <i class="fa-solid fa-users"></i>
+                <div>
+                    <label for="travelers">Travelers</label>
+                    
+                    <select id="travelers">
+                        <option value="1">1 Traveler</option>
+                        <option value="2">2 Travelers</option>
+                        <option value="3">3 Travelers</option>
+                        <option value="4">4 Travelers</option>
+                        <option value="5">5 Travelers</option>
+                        <option value="6">6+ Travelers</option>
+                    </select>
+                </div>
+            </div>
+            
+            <button type="submit" class="search-button">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Search
+            </button>
+            </form>
+        </div>
+    </div>
+</div>
+</section>
+
+<!--  QUICK STATS -->
+    <section class="stats-section">
+    
+    <div class="container stats-grid">
+
+        <div class="stat-card">
+        <i class="fa-solid fa-earth-africa"></i>
+        <div>
+            <h3>50+</h3>
+            <p>Destinations</p>
+        </div>
+    </div>
+        <div class="stat-card">
+            <i class="fa-solid fa-route"></i>
+
+        <div>
+            <h3>100+</h3>
+            <p>Tour Packages</p>
+        </div>
+        </div>
+
+        <div class="stat-card">
+            <i class="fa-solid fa-users"></i>
+            <div>
+                <h3>10K+</h3>
+                <p>Happy Travelers</p>
+            </div>
+        </div>
+
+            <div class="stat-card">
+                <i class="fa-solid fa-star"></i>
+                    <div>
+                        <h3>4.9/5</h3>
+                        <p>Average Rating</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<!--  POPULAR DESTINATIONS -->
+  <section class="destinations-section section">
+    
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-label">TOP DESTINATIONS</p>
+
+                    <h2>Explore Popular <span>Destinations</span></h2>
+                
+                </div>
+
+                    <a href="destination_gellery.html" class="view-all">
+                        View All Destinations
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+                
+                <div class="destination-grid">
+                    
+                <!-- Destination 1 -->
+                    <article class="destination-card">
+
+                        <div class="destination-image">
+
+                            <img src="images/lagos.jpg" alt="Lagos Nigeria" loading="lazy" decoding="async">
+                            <span class="destination-badge">Popular</span>
+
+                        <div class="destination-overlay">
+                            
+                            <a href="booking_form.html" class="explore-btn">
+                                Explore
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                     </div>
+
+                        <div class="destination-info">
+
+                            <div>
+                                <h3>Lagos</h3>
+                                <p><i class="fa-solid fa-location-dot"></i>Nigeria</p>
+                            </div>
+
+                            <span class="destination-price">
+                                From ₦80,000
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                <!-- Destination 2 -->
+                    <article class="destination-card">
+
+                        <div class="destination-image">
+
+                            <img src="images/cape_town_img.jpg" alt="Cape Town South Africa" loading="lazy" decoding="async">
+                            <span class="destination-badge">Trending</span>
+
+                            <div class="destination-overlay">
+
+                                <a href="booking_form.html" class="explore-btn">
+                                    Explore
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+
+                        <div class="destination-info">
+
+                            <div>
+                                <h3>Cape Town</h3>
+                                <p><i class="fa-solid fa-location-dot"></i>South Africa</p>
+                            </div>
+
+                            <span class="destination-price">From ₦250,000</span>
+
+                        </div>
+                    </article>
+
+                <!-- Destination 3 -->
+                    <article class="destination-card">
+
+                        <div class="destination-image">
+
+                            <img src="images/dubai.jpg" alt="Dubai United Arab Emirates" loading="lazy" decoding="async">
+
+                            <div class="destination-overlay">
+
+                                <a href="booking_form.html" class="explore-btn">
+                                    Explore
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+
+                        <div class="destination-info">
+
+                            <div>
+                                <h3>Dubai</h3>
+                                <p>
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    UAE
+                                </p>
+                            </div>
+
+                            <span class="destination-price"> From ₦450,000</span>
+
+                        </div>
+                    </article>
+
+
+                <!-- Destination 4 -->
+                    <article class="destination-card">
+
+                        <div class="destination-image">
+
+                            <img src="images/paris.jpg" alt="Paris France" loading="lazy" decoding="async">
+
+                            <div class="destination-overlay">
+
+                                <a href="booking_form.html" class="explore-btn">
+                                    Explore
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+
+                        <div class="destination-info">
+
+                            <div>
+                                <h3>Paris</h3>
+                                <p>
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    France
+                                </p>
+                            </div>
+
+                            <span class="destination-price">From ₦650,000</span>
+
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FEATURED TOUR PACKAGES -->
+         <section class="packages-section section">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <p class="section-label">TRAVEL WITH US</p>
+
+                    <h2>
+                        Featured <span>Tour Packages</span>
+                    </h2>
+
+                    <p class="section-description">
+                        Carefully designed travel experiences for individuals,
+                        couples, families and groups.
+                    </p>
+
+                </div>
+
+
+                <div class="package-grid">
+
+                    <article class="package-card">
+
+                        <div class="package-image">
+
+                            <img src="images/lagos-tour.jpg" alt="Lagos tour package" loading="lazy" decoding="async">
+
+                            <span class="package-duration">
+                                <i class="fa-regular fa-clock"></i>
+                                3 Days
+                            </span>
+                        </div>
+
+                        <div class="package-content">
+
+                            <p class="package-location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Lagos, Nigeria
+                            </p>
+
+                            <h3>Lagos City Escape</h3>
+
+                            <p>
+                                Experience the vibrant culture, beautiful
+                                beaches and exciting nightlife of Lagos.
+                            </p>
+
+                            <div class="package-bottom">
+
+                                <div>
+                                    <small>Starting from</small>
+                                    <strong>₦120,000</strong>
+                                </div>
+
+                                <a href="booking_form.html" class="package-btn">
+                                    Book
+                                </a>
+
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="package-card">
+
+                        <div class="package-image">
+
+                            <img src="images/cape-town-tour.jpg" alt="Cape Town tour package" loading="lazy" decoding="async">
+
+                            <span class="package-duration">
+                                <i class="fa-regular fa-clock"></i>
+                                5 Days
+                            </span>
+
+                        </div>
+
+                        <div class="package-content">
+
+                            <p class="package-location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Cape Town, South Africa
+                            </p>
+
+                            <h3>Cape Town Adventure</h3>
+
+                            <p>
+                                Discover Table Mountain, beautiful coastlines
+                                and the best attractions of Cape Town.
+                            </p>
+
+                            <div class="package-bottom">
+
+                                <div>
+                                    <small>Starting from</small>
+                                    <strong>₦350,000</strong>
+                                </div>
+
+                                <a href="booking_form.html" class="package-btn">
+                                    Book
+                                </a>
+
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="package-card">
+
+                        <div class="package-image">
+
+                            <img src="images/dubai.jpg" alt="Dubai tour package" loading="lazy" decoding="async">
+
+                            <span class="package-duration">
+                                <i class="fa-regular fa-clock"></i>
+                                6 Days
+                            </span>
+
+                        </div>
+
+                        <div class="package-content">
+
+                            <p class="package-location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Dubai, UAE
+                            </p>
+
+                            <h3>Dubai Luxury Experience</h3>
+
+                            <p>
+                                Enjoy luxury shopping, desert adventures,
+                                world-class attractions and more.
+                            </p>
+
+                            <div class="package-bottom">
+
+                                <div>
+                                    <small>Starting from</small>
+                                    <strong>₦550,000</strong>
+                                </div>
+
+                                <a href="booking_form.html" class="package-btn">
+                                    Book
+                                </a>
+
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- TRAVEL COST CALCULATOR -->
+        <section class="calculator-section section">
+
+            <div class="container calculator-wrapper">
+
+                <div class="calculator-info">
+
+                    <p class="section-label">PLAN YOUR TRIP</p>
+
+                    <h2>
+                        Estimate Your
+                        <span>Travel Cost</span>
+                    </h2>
+
+                    <p>
+                        Get a quick estimate of how much your next adventure
+                        could cost. Select your destination, package and number
+                        of travelers.
+                    </p>
+
+                    <div class="calculator-features">
+
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            <span>Instant price estimate</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            <span>Flexible travel options</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            <span>No hidden charges</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calculator-card">
+
+                    <h3>
+                        <i class="fa-solid fa-calculator"></i>
+                        Trip Cost Calculator
+                    </h3>
+
+                    <form id="calculatorForm">
+
+                        <div class="form-group">
+
+                            <label for="calcDestination">Destination</label>
+
+                            <select id="calcDestination" required>
+
+                                <option value="">Select destination</option>
+                                <option value="80000">Lagos — ₦80,000</option>
+                                <option value="250000">Cape Town — ₦250,000</option>
+                                <option value="450000">Dubai — ₦450,000</option>
+                                <option value="650000">Paris — ₦650,000</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="calcPackage">Tour Package</label>
+
+                            <select id="calcPackage" required>
+                                <option value="">Select package</option>
+                                <option value="1">Standard Package</option>
+                                <option value="1.25">Premium Package (+25%)</option>
+                                <option value="1.5">Luxury Package (+50%)</option>
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="calcTravelers">Number of Travelers</label>
+                            <input type="number" id="calcTravelers"  min="1" max="20" value="1" required>
+                        </div>
+
+                        <button type="submit" class="calculator-button">
+                            Calculate Cost
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </form>
+
+                    <div class="calculation-result" id="calculationResult">
+                        <span>Estimated Total</span>
+                        <strong id="totalCost">₦0</strong>
+                        <small>Estimated price per selected trip</small>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- IMAGE SLIDER -->
+        <section class="slider-section section">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <p class="section-label">TRAVEL INSPIRATION</p>
+
+                    <h2>
+                        Moments Worth
+                        <span>Remembering</span>
+                    </h2>
+
+                </div>
+
+                <div class="slider" id="travelSlider">
+
+                    <div class="slide active">
+
+                        <img
+                          src="images/zanzibar.jpg"
+                            alt="Beautiful beach destination in Zanzibar"
+                            fetchpriority="high"
+                            decoding="async">
+
+                        <div class="slide-caption">
+                            <h3>Discover New Horizons</h3>
+                            <p>Every journey begins with a single step.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="slide">
+
+                        <img src="images/tokyo.jpg" alt="Travel adventure" loading="lazy" decoding="async">
+
+                        <div class="slide-caption">
+                            <h3>Adventure Awaits</h3>
+                            <p>Explore places you've only dreamed about.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="slide">
+
+                        <img src="images/bali.jpg" alt="Beautiful holiday destination" loading="lazy" decoding="async">
+
+                        <div class="slide-caption">
+                            <h3>Create Beautiful Memories</h3>
+                            <p>Travel farther. Experience more.</p>
+                        </div>
+
+                    </div>
+
+                    <button class="slider-control prev"
+                            id="prevSlide"
+                            aria-label="Previous slide">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <button class="slider-control next"
+                            id="nextSlide"
+                            aria-label="Next slide">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                    <div class="slider-dots" id="sliderDots">
+                        <button class="dot active" data-slide="0" aria-label="Go to slide 1" aria-current="true"></button>
+                        <button class="dot" data-slide="1" aria-label="Go to slide 2"></button>
+                        <button class="dot" data-slide="2" aria-label="Go to slide 3"></button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- WHY CHOOSE US -->
+        <section class="why-section section">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <p class="section-label">WHY SMART TRAVEL?</p>
+
+                    <h2>
+                        Travel Better With
+                        <span>Us</span>
+                    </h2>
+
+                    <p class="section-description">
+                        We make planning your next adventure simple,
+                        convenient and enjoyable.
+                    </p>
+
+                </div>
+
+
+                <div class="why-grid">
+
+                    <div class="why-card">
+
+                        <div class="why-icon">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+
+                        <h3>Expert Destination Guides</h3>
+
+                        <p>
+                            Get useful travel information and discover the
+                            best attractions at every destination.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <div class="why-icon">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+
+                        <h3>Affordable Packages</h3>
+
+                        <p>
+                            Choose from flexible packages designed to fit
+                            different budgets and travel styles.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <div class="why-icon">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+
+                        <h3>24/7 Travel Support</h3>
+
+                        <p>
+                            Our travel support team is available to help
+                            make your journey smooth and stress-free.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <div class="why-icon">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </div>
+
+                        <h3>Safe & Reliable</h3>
+
+                        <p>
+                            Travel with confidence knowing your trip is
+                            carefully planned and professionally managed.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CTA -->
+        <section class="cta-section">
+
+            <div class="cta-overlay"></div>
+
+            <div class="container cta-content">
+
+                <p class="section-label">YOUR NEXT ADVENTURE STARTS HERE</p>
+                <h2>Ready to Explore<span>The World?</span></h2>
+                <p>Start planning your unforgettable journey today.</p>
+
+                <a href="booking_form.html" class="btn btn-primary">
+                    Book Your Adventure
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+        </section>
+    </main>
+
+
+    <!--  FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+
+                <a href="home.html" class="logo footer-logo">
+                    <i class="fa-solid fa-earth-americas"></i>
+                    <span>Smart<span>Travel</span></span>
+                </a>
+
+                <p>
+                    Your trusted travel partner for unforgettable journeys,
+                    exciting adventures and memorable experiences.
+                </p>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="home.html">Home</a>
+                <a href="destination_gellery.html">Destinations</a>
+                <a href="tour_packages.html">Tour Packages</a>
+                <a href="booking_form.html">Book a Tour</a>
+            </div>
+
+
+            <div class="footer-column">
+                <h3>Information</h3>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="#">Travel Guide</a>
+                <a href="#">FAQs</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-location-dot"></i>Port Harcourt, Nigeria</p>
+                <p><i class="fa-solid fa-phone"></i>+234 800 000 0000</p>
+                <p><i class="fa-solid fa-envelope"></i>info@smarttravel.com</p>
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <div class="container">
+                <p>
+                    &copy; <span id="currentYear"></span>
+                    Smart Travel & Tour Guide.
+                    All Rights Reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- SEARCH RESULT POPUP -->
+    <div
+    class="search-modal"
+    id="searchModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="searchModalTitle"
+    aria-hidden="true"
+>
+
+        <div class="search-modal-content">
+
+            <button class="modal-close" id="closeSearchModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="modal-icon">
+                <i class="fa-solid fa-location-dot"></i>
+            </div>
+
+           <h2 id="searchModalTitle">Destination Found!</h2>
+            <p id="searchResultMessage"></p>
+            <a href="destination_gellery.html" class="btn btn-primary">View Destinations</a>
+
+        </div>
+    </div>
+
+    <script src="js/home.js"></script>
+
+</body>
+</html>

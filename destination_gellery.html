@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description"
+    content="Explore amazing destinations with Smart Travel & Tour Guide. Search and discover beautiful locations around the world.">
+<title>Destinations | Smart Travel & Tour Guide</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- External CSS -->
+<link rel="stylesheet" href="css/destination_gellery.css">
+
+</head>
+
+<body>
+
+<!--  HEADER -->
+<header class="header">
+
+    <div class="container nav-container">
+
+        <a href="home.html" class="logo">
+            <i class="fa-solid fa-earth-americas"></i>
+            <span>Smart<span>Travel</span></span>
+        </a>
+
+        <nav class="navbar" id="navbar">
+
+            <a href="home.html" class="nav-link">Home</a>
+            <a href="destination_gellery.html" class="nav-link active">Destinations</a>
+            <a href="tour_packages.html" class="nav-link">Tour Packages</a>
+            <a href="booking_form.html" class="nav-link">Book a Tour</a>
+            <a href="testimonials.html" class="nav-link">Testimonials</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <a href="booking_form.html" class="nav-button">Book Now</a>
+
+        </nav>
+
+        <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+</header>
+
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+
+        <p class="hero-label">
+            <i class="fa-solid fa-compass"></i>
+            DISCOVER AMAZING PLACES
+        </p>
+
+        <h1>
+            Explore Your Next
+            <span>Dream Destination</span>
+        </h1>
+
+        <p>
+            From breathtaking beaches and vibrant cities to historic
+            landmarks and unforgettable adventures, discover destinations
+            waiting to be explored.
+        </p>
+
+        <div class="breadcrumb">
+
+            <a href="home.html">Home</a>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <span>Destinations</span>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- DESTINATION INTRO -->
+<section class="destination-intro section">
+
+    <div class="container intro-content">
+
+        <p class="section-label">
+            EXPLORE THE WORLD
+        </p>
+
+        <h2>
+            Find A Place That
+            <span>Inspires You</span>
+        </h2>
+
+        <p class="intro-description">
+            Search through our carefully selected destinations and find
+            the perfect location for your next holiday, adventure,
+            business trip or family vacation.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- SEARCH AND FILTER -->
+<section class="filter-section">
+
+    <div class="container">
+
+        <!-- Search Box -->
+        <div class="destination-search">
+
+            <div class="search-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            <input type="text"
+                id="destinationSearch"
+                placeholder="Search destination, city or country...">
+
+            <button id="clearSearch"
+                class="clear-search"
+                aria-label="Clear search">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+
+            <button class="filter-btn active"
+                data-filter="all">
+                <i class="fa-solid fa-earth-africa"></i>
+                All Destinations
+            </button>
+
+            <button class="filter-btn"
+                data-filter="africa">
+                Africa
+            </button>
+
+            <button class="filter-btn"
+                data-filter="europe">
+                Europe
+            </button>
+
+            <button class="filter-btn"
+                data-filter="asia">
+                Asia
+            </button>
+
+            <button class="filter-btn"
+                data-filter="middle-east">
+                Middle East
+            </button>
+
+        </div>
+
+
+        <!-- Result Information -->
+        <div class="result-info">
+
+            <p>
+                Showing
+                <strong id="resultCount">11</strong>
+                destinations
+            </p>
+
+            <span id="searchStatus">
+                Explore our recommended travel locations
+            </span>
+
+        </div>
+    </div>
+</section>
+
+     <!-- DESTINATION GALLERY -->
+<section class="gallery-section section">
+
+    <div class="container">
+
+        <div class="destination-grid"
+            id="destinationGrid">
+
+                 <!-- LAGOS -->
+            <article class="destination-card"
+                data-category="africa"
+                data-name="lagos nigeria beach city">
+
+                <div class="card-image">
+
+                    <img src="images/lagos.jpg" alt="Lagos Nigeria" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+
+                    <span class="destination-tag">
+                        Popular
+                    </span>
+
+                    <button class="favorite-btn"
+                        aria-label="Add Lagos to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="card-image-content">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Nigeria
+                        </span>
+
+                        <h3>Lagos</h3>
+
+                    </div>
+
+                </div>
+
+                <div class="card-details">
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <span>4.8</span>
+
+                    </div>
+
+                    <p>
+                        Experience vibrant culture, beautiful beaches,
+                        exciting nightlife and modern city attractions.
+                    </p>
+
+                    <div class="card-bottom">
+
+                        <div>
+
+                            <small>Starting from</small>
+                            <strong>₦80,000</strong>
+
+                        </div>
+
+                        <button class="details-btn"
+                            data-destination="Lagos">
+                            View Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+                 <!-- CAPE TOWN -->
+            <article class="destination-card"
+                data-category="africa"
+                data-name="cape town south africa mountain beach">
+
+                <div class="card-image">
+
+                    <img src="images/cape-town.jpg" alt="Cape Town South Africa" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+
+                    <span class="destination-tag">
+                        Trending
+                    </span>
+
+                    <button class="favorite-btn"
+                        aria-label="Add Cape Town to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="card-image-content">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            South Africa
+                        </span>
+
+                        <h3>Cape Town</h3>
+
+                    </div>
+
+                </div>
+
+                <div class="card-details">
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <span>4.9</span>
+
+                    </div>
+
+                    <p>
+                        Discover stunning mountains, coastlines,
+                        vineyards and unforgettable outdoor adventures.
+                    </p>
+
+                    <div class="card-bottom">
+
+                        <div>
+
+                            <small>Starting from</small>
+                            <strong>₦250,000</strong>
+
+                        </div>
+
+                        <button class="details-btn"
+                            data-destination="Cape Town">
+                            View Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+                 <!-- ZANZIBAR -->
+            <article class="destination-card"
+                data-category="africa"
+                data-name="zanzibar tanzania africa island beach">
+
+                <div class="card-image">
+
+                    <img src="images/zanzibar.jpg" alt="Zanzibar Tanzania" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+
+                    <button class="favorite-btn"
+                        aria-label="Add Zanzibar to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="card-image-content">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Tanzania
+                        </span>
+
+                        <h3>Zanzibar</h3>
+
+                    </div>
+
+                </div>
+
+                <div class="card-details">
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <span>4.9</span>
+
+                    </div>
+
+                    <p>
+                        Relax on white sandy beaches and enjoy the
+                        crystal-clear waters of this tropical paradise.
+                    </p>
+
+                    <div class="card-bottom">
+
+                        <div>
+
+                            <small>Starting from</small>
+                            <strong>₦300,000</strong>
+
+                        </div>
+
+                        <button class="details-btn"
+                            data-destination="Zanzibar">
+                            View Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+                 <!-- ACCRA -->
+            <article class="destination-card"
+                data-category="africa"
+                data-name="accra ghana africa culture city">
+
+                <div class="card-image">
+
+                    <img src="images/accra.jpg" alt="Accra Ghana" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+
+                    <button class="favorite-btn"
+                        aria-label="Add Accra to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="card-image-content">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Ghana
+                        </span>
+
+                        <h3>Accra</h3>
+
+                    </div>
+                </div>
+
+                <div class="card-details">
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <span>4.7</span>
+
+                    </div>
+
+                    <p>
+                        Discover Ghanaian culture, historic attractions,
+                        delicious food and exciting city life.
+                    </p>
+
+                    <div class="card-bottom">
+
+                        <div>
+
+                            <small>Starting from</small>
+                            <strong>₦180,000</strong>
+
+                        </div>
+
+                        <button class="details-btn"
+                            data-destination="Accra">
+                            View Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+                 <!-- PARIS -->
+            <article class="destination-card"
+                data-category="europe"
+                data-name="paris france europe eiffel tower">
+
+                <div class="card-image">
+
+                    <img src="images/paris.jpg"
+                        alt="Paris France" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+
+                    <span class="destination-tag">
+                        Romantic
+                    </span>
+
+                    <button class="favorite-btn"
+                        aria-label="Add Paris to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="card-image-content">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            France
+                        </span>
+
+                        <h3>Paris</h3>
+
+                    </div>
+
+                </div>
+
+                <div class="card-details">
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <span>4.9</span>
+
+                    </div>
+
+                    <p>
+                        Explore iconic landmarks, art museums, fashion,
+                        fine dining and the beauty of the City of Light.
+                    </p>
+
+                    <div class="card-bottom">
+
+                        <div>
+
+                            <small>Starting from</small>
+                            <strong>₦650,000</strong>
+
+                        </div>
+
+                        <button class="details-btn"
+                            data-destination="Paris">
+                            View Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+                 <!-- LONDON -->
+            <article class="destination-card"
+                data-category="europe"
+                data-name="london england united kingdom europe">
+
+                <div class="card-image">
+
+                    <img src="images/london.jpg"
+                        alt="London United Kingdom" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+
+                    <button class="favorite-btn"
+                        aria-label="Add London to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="card-image-content">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            United Kingdom
+                        </span>
+
+                        <h3>London</h3>
+
+                    </div>
+
+                </div>
+
+                <div class="card-details">
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <span>4.8</span>
+
+                    </div>
+
+                    <p>
+                        Experience history, royal landmarks, museums,
+                        theatres and the energy of a world-famous city.
+                    </p>
+
+                    <div class="card-bottom">
+
+                        <div>
+
+                            <small>Starting from</small>
+                            <strong>₦700,000</strong>
+
+                        </div>
+
+                        <button class="details-btn"
+                            data-destination="London">
+                            View Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+                 <!-- ROME -->
+            
+            <article class="destination-card"
+                data-category="europe"
+                data-name="rome italy europe history colosseum">
+
+                <div class="card-image">
+
+                    <img src="images/rome.jpg" alt="Rome Italy" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+
+                    <button class="favorite-btn"
+                        aria-label="Add Rome to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="card-image-content">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Italy
+                        </span>
+
+                        <h3>Rome</h3>
+
+                    </div>
+                </div>
+
+                <div class="card-details">
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <span>4.8</span>
+
+                    </div>
+
+                    <p>
+                        Walk through ancient history and discover
+                        magnificent architecture, food and culture.
+                    </p>
+
+                    <div class="card-bottom">
+
+                        <div>
+
+                            <small>Starting from</small>
+                            <strong>₦680,000</strong>
+
+                        </div>
+
+                        <button class="details-btn"
+                            data-destination="Rome">
+                            View Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+                 <!-- DUBAI -->
+            
+            <article class="destination-card"
+                data-category="middle-east"
+                data-name="dubai united arab emirates uae middle east luxury">
+
+                <div class="card-image">
+
+                    <img src="images/dubai.jpg"
+                        alt="Dubai United Arab Emirates" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+
+                    <span class="destination-tag">
+                        Luxury
+                    </span>
+
+                    <button class="favorite-btn"
+                        aria-label="Add Dubai to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="card-image-content">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            UAE
+                        </span>
+
+                        <h3>Dubai</h3>
+
+                    </div>
+
+                </div>
+
+                <div class="card-details">
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <span>4.9</span>
+
+                    </div>
+
+                    <p>
+                        Experience luxury shopping, desert adventures,
+                        futuristic architecture and world-class attractions.
+                    </p>
+
+                    <div class="card-bottom">
+
+                        <div>
+
+                            <small>Starting from</small>
+                            <strong>₦450,000</strong>
+
+                        </div>
+
+                        <button class="details-btn"
+                            data-destination="Dubai">
+                            View Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+                 <!-- ABU DHABI -->
+            
+            <article class="destination-card"
+                data-category="middle-east"
+                data-name="abu dhabi united arab emirates uae middle east">
+
+                <div class="card-image">
+
+                    <img src="images/abu-dhabi.jpg" alt="Abu Dhabi UAE" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+
+                    <button class="favorite-btn"
+                        aria-label="Add Abu Dhabi to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="card-image-content">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            UAE
+                        </span>
+
+                        <h3>Abu Dhabi</h3>
+
+                    </div>
+                </div>
+
+                <div class="card-details">
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <span>4.8</span>
+
+                    </div>
+
+                    <p>
+                        Enjoy beautiful architecture, cultural landmarks,
+                        luxury resorts and thrilling adventures.
+                    </p>
+
+                    <div class="card-bottom">
+
+                        <div>
+
+                            <small>Starting from</small>
+                            <strong>₦500,000</strong>
+
+                        </div>
+
+                        <button class="details-btn"
+                            data-destination="Abu Dhabi">
+                            View Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+                 <!-- TOKYO -->
+           
+            <article class="destination-card"
+                data-category="asia"
+                data-name="tokyo japan asia technology culture">
+
+                <div class="card-image">
+
+                    <img src="images/tokyo.jpg" alt="Tokyo Japan" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+
+                    <span class="destination-tag">Modern</span>
+
+                    <button class="favorite-btn"
+                        aria-label="Add Tokyo to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="card-image-content">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Japan
+                        </span>
+
+                        <h3>Tokyo</h3>
+
+                    </div>
+                </div>
+
+                <div class="card-details">
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <span>4.9</span>
+
+                    </div>
+
+                    <p>
+                        Discover an exciting blend of modern technology,
+                        ancient traditions and incredible food.
+                    </p>
+
+                    <div class="card-bottom">
+
+                        <div>
+
+                            <small>Starting from</small>
+                            <strong>₦900,000</strong>
+
+                        </div>
+
+                        <button class="details-btn"
+                            data-destination="Tokyo">
+                            View Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+                 <!-- BALI -->
+           
+            <article class="destination-card"
+                data-category="asia"
+                data-name="bali indonesia asia island beach nature">
+
+                <div class="card-image">
+
+                    <img src="images/bali.jpg"
+                        alt="Bali Indonesia" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+
+                    <span class="destination-tag">
+                        Paradise
+                    </span>
+
+                    <button class="favorite-btn"
+                        aria-label="Add Bali to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="card-image-content">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Indonesia
+                        </span>
+
+                        <h3>Bali</h3>
+
+                    </div>
+                </div>
+
+                <div class="card-details">
+
+                    <div class="rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <span>4.9</span>
+
+                    </div>
+
+                    <p>
+                        Escape to beautiful beaches, tropical landscapes,
+                        temples and peaceful island experiences.
+                    </p>
+
+                    <div class="card-bottom">
+
+                        <div>
+
+                            <small>Starting from</small>
+                            <strong>₦750,000</strong>
+
+                        </div>
+
+                        <button class="details-btn"
+                            data-destination="Bali">
+                            View Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+        </div>
+
+
+        <!-- No Results -->
+        <div class="no-results" id="noResults">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <h3>No Destinations Found</h3>
+
+            <p>
+                Try searching for another city, country or category.
+            </p>
+
+            <button id="resetFilters"
+                class="reset-btn">
+                Reset Search
+            </button>
+
+        </div>
+    </div>
+</section>
+
+
+     <!-- CALL TO ACTION -->
+
+<section class="cta-section">
+
+    <div class="cta-overlay"></div>
+
+    <div class="container cta-content">
+
+        <p class="section-label">
+            READY FOR YOUR NEXT JOURNEY?
+        </p>
+
+        <h2>
+            Found Your Dream
+            <span>Destination?</span>
+        </h2>
+
+        <p>
+            Let us help you turn your travel dreams into an unforgettable
+            experience.
+        </p>
+
+        <a href="booking_form.html" class="cta-button">
+            Book Your Tour Now
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+</section>
+
+
+     <!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div class="footer-about">
+
+            <a href="home.html" class="logo footer-logo">
+                <i class="fa-solid fa-earth-americas"></i>
+                <span>Smart<span>Travel</span></span>
+            </a>
+
+            <p>
+                Your trusted travel partner for exciting adventures,
+                unforgettable journeys and memorable experiences.
+            </p>
+
+            <div class="social-links">
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Twitter">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="#" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+            </div>
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <a href="home.html">Home</a>
+            <a href="destination_gellery.html">Destinations</a>
+            <a href="tour_packages.html">Tour Packages</a>
+            <a href="booking_form.html">Book a Tour</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Information</h3>
+
+            <a href="testimonials.html">Testimonials</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="#">Travel Guide</a>
+            <a href="#">FAQs</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Port Harcourt, Nigeria
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +234 800 000 0000
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                info@smarttravel.com
+            </p>
+
+        </div>
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <div class="container">
+
+            <p>
+                &copy; <span id="currentYear"></span>
+                Smart Travel & Tour Guide. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+     <!-- DESTINATION DETAILS MODAL -->
+
+<div class="destination-modal"
+    id="destinationModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="closeModal" aria-label="Close modal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="modal-icon">
+            <i class="fa-solid fa-plane-departure"></i>
+        </div>
+
+        <h2 id="modalDestinationName">Destination</h2>
+        <p id="modalDestinationInfo">Destination information will appear here.</p>
+
+        <div class="modal-actions">
+
+            <a href="booking_form.html" class="modal-book-btn">
+                Book This Destination
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <button class="modal-cancel-btn"
+                id="cancelModal">
+                Close
+            </button>
+
+        </div>
+    </div>
+</div>
+
+<script src="js/destination_gellery.js"></script>
+
+</body>
+</html>

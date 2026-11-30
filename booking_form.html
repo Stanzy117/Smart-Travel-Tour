@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Book your next adventure with Smart Travel & Tour Guide. Choose a destination, tour package, travel date and customize your trip.">
+
+    <title>Book a Tour | Smart Travel & Tour Guide</title>
+
+    <link rel="stylesheet" href="css/booking_form.css">
+    
+</head>
+<body>
+
+      <!-- HEADER   -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="home.html" class="logo">Smart<span>Travel</span></a>
+
+            <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu"
+                aria-expanded="false" aria-controls="mainNav">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="home.html">Home</a>
+                <a href="destination_gellery.html">Destinations</a>
+                <a href="tour_packages.html">Tour Packages</a>
+                <a href="booking_form.html" class="active" aria-current="page">Booking</a>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!--  PAGE HERO  -->
+    <section class="booking-hero">
+        <div class="container booking-hero-content">
+            <span class="hero-label">PLAN YOUR ADVENTURE</span>
+            <h1>Book Your <span>Dream Journey</span></h1>
+            <p>
+                Choose your destination, select a tour package and customize
+                your trip. Your next unforgettable adventure starts here.
+            </p>
+        </div>
+    </section>
+
+    <!--  BOOKING SECTION -->
+    <main class="booking-section">
+
+        <div class="container booking-layout">
+
+            <!--  FORM -->
+            <section class="booking-form-card">
+
+                <div class="section-heading">
+                    <span class="section-label">RESERVATION FORM</span>
+                    <h2>Plan Your Trip</h2>
+                    <p>
+                        Fill in your travel details below and we'll prepare
+                        your booking summary.
+                    </p>
+                </div>
+
+                <form id="bookingForm" novalidate>
+
+                    <!-- TRIP DETAILS -->
+                    <div class="form-section">
+                        <div class="form-section-title">
+                            <span class="step-number">01</span>
+                            <div>
+                                <h3>Trip Details</h3>
+                                <p>Tell us about your planned adventure.</p>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+
+                            <!-- Destination -->
+                            <div class="form-group">
+
+                                <label for="destination">Destination<span class="required">*</span></label>
+
+                                <select id="destination" name="destination" required>
+                                    <option value="">Select a destination</option>
+                                    <option value="Lagos">Lagos, Nigeria</option>
+                                    <option value="Obudu">Obudu, Nigeria</option>
+                                    <option value="Zanzibar">Zanzibar, Tanzania</option>
+                                    <option value="Cape Town">Cape Town, South Africa</option>
+                                    <option value="Seychelles">Seychelles</option>
+                                    <option value="Dubai">Dubai, UAE</option>
+                                    <option value="Paris">Paris, France</option>
+                                    <option value="Marrakech">Marrakech, Morocco</option>
+                                </select>
+
+                                <small class="error-message" id="destinationError"></small>
+
+                            </div>
+
+                            <!-- Package -->
+                            <div class="form-group">
+
+                                <label for="package">Tour Package<span class="required">*</span></label>
+
+                                <select id="package" name="package" required>
+                                    <option value="">Select a package</option>
+                                    <option value="basic" data-price="350">Explorer Package — $350/person</option>
+                                    <option value="classic" data-price="650">Classic Adventure — $650/person</option>
+                                    <option value="premium" data-price="950">Premium Escape — $950/person</option>
+                                    <option value="luxury" data-price="1500">Luxury Experience — $1,500/person</option>
+                                </select>
+
+                                <small class="error-message" id="packageError"></small>
+
+                            </div>
+
+                            <!-- Travelers -->
+                            <div class="form-group">
+
+                                <label for="travelers">Number of Travelers<span class="required">*</span></label>
+
+                                <div class="number-control">
+
+                                    <button type="button" class="number-btn" id="decreaseTravelers" aria-label="Decrease number of travelers">
+                                        −
+                                    </button>
+
+                                    <input type="number" id="travelers" name="travelers" value="1" min="1" max="20" required>
+
+                                    <button type="button" class="number-btn" id="increaseTravelers" aria-label="Increase number of travelers">
+                                        +
+                                    </button>
+
+                                </div>
+
+                                <small class="error-message" id="travelersError"></small>
+
+                            </div>
+
+                            <!-- Travel Date -->
+                            <div class="form-group">
+                                <label for="travelDate">Travel Date<span class="required">*</span></label>
+                                <input type="date" id="travelDate" name="travelDate" required>
+                                <small class="error-message" id="travelDateError"></small>
+                            </div>
+
+                            <!-- Return Date -->
+                            <div class="form-group">
+                                <label for="returnDate">Return Date</label>
+                                <input type="date" id="returnDate" name="returnDate">
+                                <small class="error-message" id="returnDateError"></small>
+                            </div>
+
+                            <!-- Accommodation -->
+                            <div class="form-group">
+
+                                <label for="accommodation">Accommodation</label>
+
+                                <select id="accommodation" name="accommodation">
+                                    <option value="none" data-price="0">No accommodation</option>
+                                    <option value="standard" data-price="120">Standard Hotel — $120/night</option>
+                                    <option value="comfort" data-price="220">Comfort Hotel — $220/night</option>
+                                    <option value="luxury" data-price="400">Luxury Hotel — $400/night</option>
+                                </select>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EXTRA OPTIONS -->
+                    <div class="form-section">
+                        <div class="form-section-title">
+                            <span class="step-number">02</span>
+                            <div>
+                                <h3>Customize Your Trip</h3>
+                                <p>Add extra services to your adventure.</p>
+                            </div>
+                        </div>
+
+                        <div class="extras-grid">
+                            <label class="extra-option">
+                            <input type="checkbox" name="extras" value="airport" data-price="80">
+                                <span class="custom-check"></span>
+
+                                <span class="extra-content">
+                                    <strong>Airport Transfer</strong>
+                                    <small>Private airport pickup & drop-off</small>
+                                </span>
+
+                                <span class="extra-price">+$80</span>
+                            </label>
+
+                            <label class="extra-option">
+                            <input type="checkbox" name="extras" value="guide" data-price="150">
+                                <span class="custom-check"></span>
+
+                                <span class="extra-content">
+                                    <strong>Private Tour Guide</strong>
+                                    <small>Personal guide throughout your tour</small>
+                                </span>
+
+                                <span class="extra-price">+$150</span>
+                            </label>
+
+                            <label class="extra-option">
+                            <input type="checkbox" name="extras" value="insurance" data-price="60">
+                                <span class="custom-check"></span>
+
+                                <span class="extra-content">
+                                    <strong>Travel Insurance</strong>
+                                    <small>Additional protection for your journey</small>
+                                </span>
+
+                                <span class="extra-price">+$60</span>
+                            </label>
+
+                            <label class="extra-option">
+                            <input type="checkbox" name="extras" value="photography" data-price="180">
+                                <span class="custom-check"></span>
+
+                                <span class="extra-content">
+                                    <strong>Travel Photography</strong>
+                                    <small>Professional memories of your adventure</small>
+                                </span>
+
+                                <span class="extra-price">+$180</span>
+                            </label>
+                        </div>
+                    </div>
+
+
+                    <!-- PERSONAL INFORMATION -->
+                    <div class="form-section">
+                        <div class="form-section-title">
+                            <span class="step-number">03</span>
+                            <div>
+                                <h3>Your Information</h3>
+                                <p>Enter your contact details.</p>
+                            </div>
+
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="fullName">Full Name<span class="required">*</span></label>
+                                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" 
+                                    autocomplete="name" required>
+                                <small class="error-message" id="fullNameError"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address<span class="required">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com"
+                                    autocomplete="email" required>
+                                <small class="error-message" id="emailError"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number<span class="required">*</span></label>
+                                <input type="tel" id="phone" name="phone" placeholder="+234 810 418 3684"
+                                    autocomplete="tel" required>
+                                <small class="error-message" id="phoneError"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="country">Country</label>
+                                <input type="text" id="country" name="country" placeholder="Your country"
+                                    autocomplete="country-name">
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="specialRequests">Special Requests</label>
+                                <textarea id="specialRequests" name="specialRequests" rows="5"
+                                    placeholder="Tell us about any special requirements...">
+                                </textarea>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- TERMS -->
+                    <div class="terms-group">
+                        <label class="terms-label">
+                        <input type="checkbox" id="terms" name="terms" required>
+                            <span class="terms-check"></span>
+
+                            <span>
+                                I agree to the booking terms and understand that
+                                my booking details will be reviewed before final confirmation.
+                            </span>
+
+                        </label>
+                        <small class="error-message" id="termsError"></small>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span>Confirm Booking</span>
+                        <span class="submit-arrow">→</span>
+                    </button>
+
+                </form>
+            </section>
+
+
+            <!--  BOOKING SUMMARY -->
+            <aside class="booking-summary">
+                <div class="summary-card">
+                    <div class="summary-header">
+                        <span class="summary-label">YOUR TRIP</span>
+                        <h2>Booking Summary</h2>
+                        <p>
+                            Your estimated trip cost will appear here.
+                        </p>
+                    </div>
+
+                    <div class="summary-destination">
+                        <div class="summary-icon">✈</div>
+                        <div>
+                            <span>Destination</span>
+                            <strong id="summaryDestination">Not selected</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span>Tour package</span>
+                            <strong id="summaryPackage"> — </strong>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Travelers</span>
+                            <strong id="summaryTravelers">1</strong>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Travel date</span>
+                            <strong id="summaryTravelDate">—</strong>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Accommodation</span>
+                            <strong id="summaryAccommodation">None</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="summary-extras">
+                        <h3>Additional Services</h3>
+                        <div id="summaryExtras">
+                            <p class="empty-extra">No extras selected</p>
+                        </div>
+                    </div>
+
+                    <div class="price-breakdown">
+                        <div class="price-row">
+                            <span>Package cost</span>
+                            <strong id="packageCost">$0</strong>
+                        </div>
+
+                        <div class="price-row">
+                            <span>Accommodation</span>
+                            <strong id="accommodationCost">$0</strong>
+                        </div>
+
+                        <div class="price-row">
+                            <span>Extras</span>
+                            <strong id="extrasCost">$0</strong>
+                        </div>
+                    </div>
+
+                    <div class="total-price">
+                        <span>Estimated Total</span>
+                        <strong id="totalCost">$0</strong>
+                    </div>
+
+                    <div class="summary-note">
+                        <span>✓</span>
+                        <p>
+                            This is an estimated price. Our travel team will
+                            contact you to confirm availability and final details.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="help-card">
+                    <div class="help-icon">?</div>
+                    <div>
+                        <h3>Need Help?</h3>
+                        <p>
+                            Our travel experts are ready to help you plan your
+                            perfect adventure.
+                        </p>
+
+                        <a href="contact.html">Contact Us →</a>
+                    </div>
+                </div>
+
+            </aside>
+        </div>
+    </main>
+
+
+    <!--  CONFIRMATION MODAL -->
+    <div class="confirmation-modal" id="confirmationModal" hidden aria-hidden="true">
+
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="confirmation-dialog" role="dialog" aria-modal="true"
+             aria-labelledby="confirmationTitle">
+
+            <button type="button" class="modal-close" id="modalClose" aria-label="Close confirmation">
+                ×
+            </button>
+
+            <div class="success-icon">✓</div>
+            <span class="success-label">BOOKING REQUEST RECEIVED</span>
+            <h2 id="confirmationTitle">
+                Your Adventure Awaits!
+            </h2>
+            <p>
+                Thank you for choosing Smart Travel & Tour Guide.
+                Your booking request has been received successfully.
+            </p>
+
+            <div class="confirmation-reference">
+                <span>Booking Reference</span>
+                <strong id="bookingReference">ST-000000</strong>
+            </div>
+
+            <div class="confirmation-details">
+                <div>
+                    <span>Destination</span>
+                    <strong id="confirmDestination">—</strong>
+                </div>
+
+                <div>
+                    <span>Package</span>
+                    <strong id="confirmPackage">—</strong>
+                </div>
+
+                <div>
+                    <span>Travelers</span>
+                    <strong id="confirmTravelers">—</strong>
+                </div>
+
+                <div>
+                    <span>Estimated Total</span>
+                    <strong id="confirmTotal">$0</strong>
+                </div>
+
+            </div>
+
+            <button type="button" class="modal-btn" id="modalDone">Done</button>
+
+        </div>
+    </div>
+
+
+    <!--  FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="home.html" class="logo">Smart<span>Travel</span></a>
+                <p>Discover the world. Create unforgettable memories.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="home.html">Home</a>
+                <a href="destination_gellery.html">Destinations</a>
+                <a href="tour_packages.html">Packages</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © <span id="currentYear"></span>
+                Smart Travel & Tour Guide. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="js/booking_form.js" defer></script>
+</body>
+</html>

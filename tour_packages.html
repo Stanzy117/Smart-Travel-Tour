@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<meta name="description"
+    content="Explore affordable and exciting travel packages from Smart Travel & Tour Guide.">
+
+<title>Tour Packages | Smart Travel & Tour Guide</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+<!-- Font Awesome boostwrap-->
+<link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="css/tour_packages.css">
+
+</head>
+
+<body>
+
+<!-- HEADER-->
+
+<header class="header">
+
+    <div class="container nav-container">
+
+        <a href="home.html" class="logo">
+            <i class="fa-solid fa-earth-americas"></i>
+            <span>Smart<span>Travel</span></span>
+        </a>
+
+        <nav class="navbar" id="navbar">
+
+            <a href="home.html" class="nav-link">Home</a>
+            <a href="destination_gellery.html" class="nav-link">Destinations</a>
+            <a href="tour_packages.html" class="nav-link active">Tour Packages</a>
+            <a href="booking_form.html" class="nav-link">Book a Tour</a>
+            <a href="testimonials.html" class="nav-link">Testimonials</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <a href="booking_form.html" class="nav-button">Book Now</a>
+
+        </nav>
+
+        <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+</header>
+
+
+<!-- HERO -->
+
+<section class="page-hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+
+        <p class="hero-label">
+            <i class="fa-solid fa-suitcase-rolling"></i>
+            TRAVEL MADE SIMPLE
+        </p>
+
+        <h1>Choose Your<span>Perfect Tour Package</span></h1>
+
+        <p>
+            Discover carefully designed travel packages that combine
+            accommodation, transportation, sightseeing and unforgettable
+            experiences.
+        </p>
+
+        <div class="breadcrumb">
+
+            <a href="home.html">Home</a>
+            <i class="fa-solid fa-angle-right"></i>
+            <span>Tour Packages</span>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="package-intro section">
+
+    <div class="container intro-content">
+
+        <p class="section-label">OUR TOUR PACKAGES</p>
+
+        <h2>Travel More.<span>Worry Less.</span></h2>
+
+        <p>
+            Whether you are looking for a relaxing beach holiday,
+            an exciting city adventure or a luxury getaway, we have
+            a package designed for you.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- SEARCH & FILTER -->
+
+<section class="package-filter">
+
+    <div class="container">
+
+        <div class="filter-top">
+
+            <div class="package-search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text" id="packageSearch" placeholder="Search tour packages...">
+
+                <button
+                    id="clearSearch" class="clear-search" aria-label="Clear search">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </div>
+        </div>
+
+
+        <div class="filter-buttons">
+
+            <button
+                class="filter-btn active" data-filter="all">
+                <i class="fa-solid fa-layer-group"></i>
+                All Packages
+            </button>
+
+            <button
+                class="filter-btn" data-filter="adventure">
+                Adventure
+            </button>
+
+            <button
+                class="filter-btn" data-filter="beach">
+                Beach Holiday
+            </button>
+
+            <button
+                class="filter-btn" data-filter="city">
+                City Break
+            </button>
+
+            <button
+                class="filter-btn" data-filter="luxury">
+                Luxury
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="family">
+                Family
+            </button>
+
+        </div>
+
+
+        <div class="result-info">
+            <span><strong id="packageCount">6</strong>packages available</span>
+            <span id="packageStatus">Find your perfect holiday</span>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- PACKAGE GRID -->
+
+<section class="packages-section section">
+
+    <div class="container">
+
+        <div
+            class="package-grid" id="packageGrid">
+
+            <!-- PACKAGE 1 -->
+
+            <article
+                class="package-card"
+                data-category="beach family"
+                data-name="zanzibar beach paradise">
+
+                <div class="package-image">
+
+                    <img src="images/zanzibar.jpg" alt="Zanzibar Beach Paradise" loading="lazy" decoding="async">
+                    <div class="image-overlay"></div>
+                    <span class="package-badge">Popular</span>
+
+                    <button
+                        class="favorite-btn"
+                        aria-label="Add package to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="package-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Zanzibar, Tanzania
+                    </div>
+
+                </div>
+
+
+                <div class="package-content">
+
+                    <div class="package-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <strong>4.9</strong>
+                        <span>(128 reviews)</span>
+                    </div>
+
+                    <h3>Zanzibar Beach Paradise</h3>
+
+                    <p>
+                        Enjoy beautiful beaches, island excursions,
+                        cultural experiences and relaxing resort stays.
+                    </p>
+
+
+                    <div class="package-meta">
+
+                        <span><i class="fa-regular fa-clock"></i>5 Days</span>
+                        <span><i class="fa-solid fa-users"></i>1–10 People</span>
+
+                    </div>
+
+
+                    <div class="package-footer">
+
+                        <div class="package-price">
+
+                            <small>Starting from</small>
+                            <strong>₦300,000</strong>
+                            <span> / person</span>
+                        </div>
+
+                        <button
+                            class="details-btn"
+                            data-package="Zanzibar Beach Paradise">
+                            Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- PACKAGE 2 -->
+
+            <article
+                class="package-card"
+                data-category="adventure family"
+                data-name="cape town adventure">
+
+                <div class="package-image">
+
+                    <img src="images/cape-town.jpg" alt="Cape Town Adventure" loading="lazy" decoding="async">
+                    <div class="image-overlay"></div>
+                    <span class="package-badge">Trending</span>
+
+                    <button
+                        class="favorite-btn"
+                        aria-label="Add package to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="package-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Cape Town, South Africa
+                    </div>
+
+                </div>
+
+
+                <div class="package-content">
+
+                    <div class="package-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <strong>4.9</strong>
+                        <span>(96 reviews)</span>
+                    </div>
+
+                    <h3>Cape Town Adventure</h3>
+
+                    <p>
+                        Explore Table Mountain, scenic coastlines,
+                        vineyards and exciting outdoor attractions.
+                    </p>
+
+
+                    <div class="package-meta">
+                        <span><i class="fa-regular fa-clock"></i>6 Days</span>
+                        <span><i class="fa-solid fa-users"></i>1–8 People</span>
+                    </div>
+
+
+                    <div class="package-footer">
+
+                        <div class="package-price">
+                            <small>Starting from</small>
+                            <strong>₦450,000</strong>
+                            <span>/ person</span>
+                        </div>
+
+                        <button
+                            class="details-btn"
+                            data-package="Cape Town Adventure">
+                            Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- PACKAGE 3-->
+
+            <article
+                class="package-card"
+                data-category="city luxury"
+                data-name="dubai luxury escape">
+
+                <div class="package-image">
+
+                    <img src="images/dubai.jpg" alt="Dubai Luxury Escape" loading="lazy" decoding="async">
+                    <div class="image-overlay"></div>
+                    <span class="package-badge">Luxury</span>
+
+                    <button
+                        class="favorite-btn"
+                        aria-label="Add package to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="package-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Dubai, UAE
+                    </div>
+
+                </div>
+
+
+                <div class="package-content">
+
+                    <div class="package-rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <strong>4.9</strong>
+                        <span>(214 reviews)</span>
+
+                    </div>
+
+                    <h3>Dubai Luxury Escape</h3>
+
+                    <p>
+                        Experience luxury hotels, desert safaris,
+                        shopping malls and breathtaking city attractions.
+                    </p>
+
+
+                    <div class="package-meta">
+
+                        <span><i class="fa-regular fa-clock"></i>5 Days</span>
+                        <span><i class="fa-solid fa-users"></i>1–6 People</span>
+
+                    </div>
+
+                    <div class="package-footer">
+
+                        <div class="package-price">
+
+                            <small>Starting from</small>
+                            <strong>₦550,000</strong>
+                            <span>/ person</span>
+
+                        </div>
+
+                        <button
+                            class="details-btn"
+                            data-package="Dubai Luxury Escape">
+                            Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- PACKAGE 4-->
+
+            <article
+                class="package-card"
+                data-category="city luxury"
+                data-name="paris romantic getaway">
+
+                <div class="package-image">
+
+                    <img src="images/paris.jpg" alt="Paris Romantic Getaway" loading="lazy" decoding="async">
+                    <div class="image-overlay"></div>
+                    <span class="package-badge">Romantic</span>
+
+                    <button
+                        class="favorite-btn"
+                        aria-label="Add package to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="package-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Paris, France
+                    </div>
+
+                </div>
+
+
+                <div class="package-content">
+
+                    <div class="package-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <strong>4.8</strong>
+                        <span>(174 reviews)</span>
+                    </div>
+
+                    <h3>Paris Romantic Getaway</h3>
+
+                    <p>
+                        Discover iconic landmarks, charming streets,
+                        art, culture and romantic Parisian experiences.
+                    </p>
+
+
+                    <div class="package-meta">
+                        <span><i class="fa-regular fa-clock"></i>7 Days</span>
+                        <span><i class="fa-solid fa-users"></i>1–4 People</span>
+                    </div>
+
+
+                    <div class="package-footer">
+
+                        <div class="package-price">
+                            <small>Starting from</small>
+                            <strong>₦750,000</strong>
+                            <span>/ person</span>
+                        </div>
+
+                        <button
+                            class="details-btn"
+                            data-package="Paris Romantic Getaway">
+                            Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- PACKAGE 5 -->
+
+            <article
+                class="package-card"
+                data-category="adventure"
+                data-name="tokyo discovery adventure">
+
+                <div class="package-image">
+
+                    <img src="images/tokyo.jpg" alt="Tokyo Discovery Adventure" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+                    <span class="package-badge">New</span>
+
+                    <button
+                        class="favorite-btn"
+                        aria-label="Add package to favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <div class="package-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Tokyo, Japan
+                    </div>
+
+                </div>
+
+
+                <div class="package-content">
+
+                    <div class="package-rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <strong>4.9</strong>
+                        <span>(83 reviews)</span>
+
+                    </div>
+
+                    <h3>Tokyo Discovery Adventure</h3>
+
+                    <p>
+                        Experience Japanese culture, technology,
+                        cuisine, shopping and iconic attractions.
+                    </p>
+
+
+                    <div class="package-meta">
+                        <span><i class="fa-regular fa-clock"></i>8 Days</span>
+                        <span><i class="fa-solid fa-users"></i>1–6 People</span>
+                    </div>
+
+
+                    <div class="package-footer">
+
+                        <div class="package-price">
+
+                            <small>Starting from</small>
+                            <strong>₦950,000</strong>
+                            <span>/ person</span>
+
+                        </div>
+
+                        <button
+                            class="details-btn"
+                            data-package="Tokyo Discovery Adventure">
+
+                            Details
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- PACKAGE 6 -->
+
+            <article
+                class="package-card"
+                data-category="beach family"
+                data-name="bali tropical escape">
+
+                <div class="package-image">
+
+                    <img src="images/bali.jpg" alt="Bali Tropical Escape" loading="lazy" decoding="async">
+
+                    <div class="image-overlay"></div>
+
+                    <span class="package-badge">Paradise</span>
+
+                    <button
+                        class="favorite-btn"
+                        aria-label="Add package to favorites">
+                        <i class="fa-regular fa-heart"></i> 
+                    </button>
+
+                    <div class="package-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+                        Bali, Indonesia
+
+                    </div>
+
+                </div>
+
+
+                <div class="package-content">
+
+                    <div class="package-rating">
+
+                        <i class="fa-solid fa-star"></i>
+                        <strong>4.9</strong>
+                        <span>(151 reviews)</span>
+
+                    </div>
+
+                    <h3>Bali Tropical Escape</h3>
+
+                    <p>
+                        Relax on beautiful beaches, visit ancient temples
+                        and enjoy the natural beauty of Bali.
+                    </p>
+
+
+                    <div class="package-meta">
+
+                        <span><i class="fa-regular fa-clock"></i>6 Days</span>
+                        <span><i class="fa-solid fa-users"></i>1–8 People</span>
+
+                    </div>
+
+
+                    <div class="package-footer">
+
+                        <div class="package-price">
+
+                            <small>Starting from</small>
+                            <strong>₦700,000</strong>
+                            <span>/ person</span>
+
+                        </div>
+
+                        <button
+                            class="details-btn"
+                            data-package="Bali Tropical Escape">
+                            Details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+        </div>
+
+
+        <!-- NO RESULTS -->
+
+        <div
+            class="no-results"
+            id="noResults">
+
+            <i class="fa-solid fa-suitcase-rolling"></i>
+
+            <h3>No Packages Found</h3>
+
+            <p>Try another package name or category.</p>
+
+            <button id="resetFilters"  class="reset-btn">
+                Reset Search
+            </button>
+
+        </div>
+    </div>
+</section>
+
+
+<!--  PRICE CALCULATOR -->
+
+<section class="calculator-section section">
+
+    <div class="container calculator-wrapper">
+
+        <div class="calculator-intro">
+
+            <p class="section-label">PLAN YOUR BUDGET</p>
+
+            <h2>Estimate Your<span>Travel Cost</span></h2>
+
+            <p>
+                Select a package, number of travelers and trip duration
+                to get an estimated cost for your holiday.
+            </p>
+
+            <div class="calculator-features">
+
+                <div>
+                    <i class="fa-solid fa-calculator"></i>
+                    <span>Instant calculation</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-users"></i>
+                    <span>Multiple travelers</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-wallet"></i>
+                    <span>Budget friendly</span>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div class="calculator-card">
+
+            <div class="calculator-header">
+
+                <h3>Package Price Calculator</h3>
+                <i class="fa-solid fa-calculator"></i>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="calculatorPackage">Select Package</label>
+
+                <select id="calculatorPackage">
+                    <option value="300000">Zanzibar Beach Paradise — ₦300,000</option>
+                    <option value="450000">Cape Town Adventure — ₦450,000</option>
+                    <option value="550000">Dubai Luxury Escape — ₦550,000</option>
+                    <option value="750000">Paris Romantic Getaway — ₦750,000</option>
+                    <option value="950000">Tokyo Discovery Adventure — ₦950,000</option>
+                    <option value="700000">Bali Tropical Escape — ₦700,000</option>
+                </select>
+
+            </div>
+
+
+            <div class="calculator-row">
+
+                <div class="form-group">
+
+                    <label for="travelers">Travelers</label>
+
+                    <div class="number-control">
+
+                        <button type="button" class="number-btn"  id="decreaseTravelers">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+
+                        <input type="number" id="travelers" value="1"  min="1" max="20">
+
+                        <button type="button" class="number-btn" id="increaseTravelers">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="form-group">
+
+                    <label for="nights">Extra Nights</label>
+
+                    <div class="number-control">
+
+                        <button type="button" class="number-btn" id="decreaseNights">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+
+                        <input type="number" id="nights" value="0" min="0" max="20">
+
+                        <button type="button" class="number-btn" id="increaseNights">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="calculator-summary">
+
+                <div>
+                    <span>Package price</span>
+                    <strong id="basePrice">₦300,000</strong>
+                </div>
+
+                <div>
+                    <span>Travelers</span>
+                    <strong id="travelerDisplay">1</strong>
+                </div>
+
+                <div>
+                    <span>Extra nights</span>
+                    <strong id="nightDisplay">0</strong>
+                </div>
+
+            </div>
+
+
+            <div class="total-price">
+                <span>Estimated Total</span>
+                <strong id="totalPrice">₦300,000</strong>
+            </div>
+
+
+            <a href="booking_form.html" class="calculator-book-btn" id="calculatorBookBtn">
+                Book This Package
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <small class="calculator-note">
+                * Prices are estimates and may vary depending on
+                travel dates, accommodation and selected services.
+            </small>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta-section">
+
+    <div class="cta-overlay"></div>
+
+    <div class="container cta-content">
+
+        <p class="section-label">YOUR NEXT ADVENTURE STARTS HERE</p>
+        <h2>Ready To<span>Explore?</span></h2>
+
+        <p>
+            Choose your preferred package and let us create an
+            unforgettable travel experience for you.
+        </p>
+
+        <a href="booking_form.html" class="cta-button">
+            Start Your Booking
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div class="footer-about">
+
+            <a href="home.html" class="logo footer-logo">
+                <i class="fa-solid fa-earth-americas"></i>
+                <span>Smart<span>Travel</span></span>
+            </a>
+
+            <p>
+                Your trusted travel partner for exciting adventures,
+                unforgettable journeys and memorable experiences.
+            </p>
+
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+
+        </div>
+
+
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="home.html">Home</a>
+            <a href="destination_gellery.html">Destinations</a>
+            <a href="tour_packages.html">Tour Packages</a>
+            <a href="booking_form.html">Book a Tour</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Information</h3>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="#">Travel Guide</a>
+            <a href="#">FAQs</a>
+        </div>
+
+
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p><i class="fa-solid fa-location-dot"></i>Port Harcourt, Nigeria</p>
+            <p><i class="fa-solid fa-phone"></i>+234 800 000 0000</p>
+            <p><i class="fa-solid fa-envelope"></i>info@smarttravel.com</p>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <div class="container">
+            <p>
+                &copy;
+                <span id="currentYear"></span>
+                Smart Travel & Tour Guide.
+                All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- PACKAGE DETAILS MODAL-->
+
+<div
+    class="package-modal" id="packageModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="closeModal" aria-label="Close">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="modal-icon">
+            <i class="fa-solid fa-plane-departure"></i>
+        </div>
+
+        <p class="modal-label">TOUR PACKAGE</p>
+        <h2 id="modalPackageName">Tour Package</h2>
+        <p id="modalPackageDescription">Package details will appear here.</p>
+
+
+        <div class="modal-info-grid">
+
+            <div>
+                <i class="fa-regular fa-clock"></i>
+                <span>Duration</span>
+                <strong id="modalDuration">5 Days</strong>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Destination</span>
+                <strong id="modalLocation">Zanzibar</strong>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-wallet"></i>
+                <span>From</span>
+                <strong id="modalPrice">₦300,000</strong>
+            </div>
+
+        </div>
+
+
+        <div class="modal-actions">
+
+            <a href="booking_form.html" class="modal-book-btn" id="modalBookBtn">
+                Book This Package
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <button class="modal-cancel-btn"  id="cancelModal">
+                Close
+            </button>
+
+        </div>
+    </div>
+</div>
+
+<script src="js/tour_packages.js"></script>
+
+</body>
+</html>
